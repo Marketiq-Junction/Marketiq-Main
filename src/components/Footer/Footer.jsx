@@ -54,6 +54,7 @@ const Footer = () => {
         <Link
           href="https://wa.me/+919920892689"
           target="_blank"
+          aria-label="Chat on WhatsApp"
           onClick={() => {
             gtag("event", "whatsapp_click", {
               event_category: "social",
@@ -72,6 +73,7 @@ const Footer = () => {
       <div className="fixed bottom-4 left-4 z-50">
         <Link
           href="tel:+919920892689"
+          aria-label="Call us"
           onClick={() => {
             gtag("event", "phone_click", {
               event_category: "contact",

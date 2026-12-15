@@ -28,6 +28,8 @@ const Hero = () => {
         autoPlay
         loop
         muted
+        playsInline
+        preload="none"
         className="absolute inset-0 w-full h-full object-cover z-0"
       >
         <source src="/3.mp4" type="video/mp4" />
