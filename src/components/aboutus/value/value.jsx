@@ -153,7 +153,16 @@ const ValuesAndCulture = () => {
 
         {/* Floating Elements */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          {[...Array(8)].map((_, i) => (
+          {[
+            { left: "12%", top: "24%", duration: "7.2s", delay: "0.4s" },
+            { left: "28%", top: "68%", duration: "8.5s", delay: "1.1s" },
+            { left: "45%", top: "15%", duration: "6.8s", delay: "2.3s" },
+            { left: "63%", top: "82%", duration: "9.1s", delay: "0.7s" },
+            { left: "78%", top: "36%", duration: "7.6s", delay: "1.8s" },
+            { left: "88%", top: "71%", duration: "8.3s", delay: "0.2s" },
+            { left: "19%", top: "89%", duration: "9.4s", delay: "2.6s" },
+            { left: "54%", top: "48%", duration: "6.5s", delay: "1.5s" },
+          ].map((particle, i) => (
             <div
               key={i}
               className={`absolute opacity-30 ${
@@ -162,12 +171,10 @@ const ValuesAndCulture = () => {
                   : "w-1.5 h-1.5 bg-cyan-400 rounded-full"
               }`}
               style={{
-                left: `${Math.random() * 100}%`,
-                top: `${Math.random() * 100}%`,
-                animation: `float ${
-                  6 + Math.random() * 4
-                }s ease-in-out infinite`,
-                animationDelay: `${Math.random() * 3}s`,
+                left: particle.left,
+                top: particle.top,
+                animation: `float ${particle.duration} ease-in-out infinite`,
+                animationDelay: particle.delay,
               }}
             />
           ))}

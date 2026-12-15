@@ -1,0 +1,22 @@
+# Marketiq
+
+> Digital marketing, SEO, web design, YouTube growth, Google My Business, and business intelligence solutions.
+
+## Core Pages
+- [Home](https://marketiq.com/): Overview of Marketiq services, consultation, and agency capabilities.
+- [About Us](https://marketiq.com/aboutus): Company mission, values, culture, and marketing approach.
+- [Contact](https://marketiq.com/contact): Get in touch for a free consultation.
+
+## Services
+- [SEO Services](https://marketiq.com/seo): Search engine optimization, audits, and ranking growth.
+- [Marketing Solutions](https://marketiq.com/marketingsolution): Social media marketing and paid advertising.
+- [Web Design & Development](https://marketiq.com/webdesign): Custom website design and development.
+- [YouTube Growth](https://marketiq.com/youtube): YouTube SEO, audits, and channel growth services.
+- [Google My Business](https://marketiq.com/GoogleMyBusiness): Local SEO and Google Business Profile optimization.
+- [Video Editing](https://marketiq.com/videoediting): Professional video editing services.
+
+## Policies & Info
+- [Our Story](https://marketiq.com/Knowmore/OurStory)
+- [Product Pricing](https://marketiq.com/Knowmore/ProductPricing)
+- [Privacy Policy](https://marketiq.com/Knowmore/PrivacyPolicy)
+- [Terms and Conditions](https://marketiq.com/Knowmore/TermsAndConditions)

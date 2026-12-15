@@ -79,7 +79,7 @@ const ServiceCard = ({ service, active, onClick }) => (
   <motion.div
     role="button"
     tabIndex={0}
-    aria-selected={active}
+    aria-pressed={active}
     onClick={onClick}
     onKeyDown={(e) => e.key === "Enter" && onClick()}
     className={`cursor-pointer py-3 px-4 rounded-full flex items-center justify-between transition-all ${

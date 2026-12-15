@@ -220,6 +220,7 @@ const Footer = () => {
                   key={index}
                   href={social.link}
                   target="_blank"
+                  aria-label={social.label}
                   onClick={() =>
                     gtag(
                       "event",

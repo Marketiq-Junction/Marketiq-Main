@@ -9,7 +9,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return ( 
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
       <Script async src="https://www.googletagmanager.com/gtag/js?id=G-XWLB2Y5BHZ"></Script>
       <Script id="gtag-init" strategy="afterInteractive">
@@ -29,6 +29,8 @@ export default function RootLayout({ children }) {
         />
         <meta name="author" content="Marketiq" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        {/* Replace content with your Google Search Console verification code */}
+        <meta name="google-site-verification" content="YOUR_GOOGLE_SITE_VERIFICATION_CODE" />
 
         {/* Open Graph Metadata for Social Sharing */}
         <meta property="og:title" content="Marketiq | Revolutionizing Business Intelligence" />
@@ -36,7 +38,7 @@ export default function RootLayout({ children }) {
           property="og:description"
           content="Empowering businesses with technology-driven insights."
         />
-        <meta property="og:image" content="/og-image.jpg" />
+        <meta property="og:image" content="https://marketiq.com/lo.png" />
         <meta property="og:url" content="https://marketiq.com/" />
         <meta property="og:type" content="website" />
 
@@ -47,7 +49,7 @@ export default function RootLayout({ children }) {
           name="twitter:description"
           content="Discover innovative business intelligence solutions."
         />
-        <meta name="twitter:image" content="/twitter-image.jpg" />
+        <meta name="twitter:image" content="https://marketiq.com/lo.png" />
 
         {/* Robots and Canonical Links */}
         <meta name="robots" content="index, follow" />

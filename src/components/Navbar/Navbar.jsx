@@ -163,6 +163,7 @@ const Navbar = () => {
           <button
             className="text-3xl text-gray-900 focus:outline-none"
             onClick={toggleMobileMenu}
+            aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
           >
             {isMobileMenuOpen ? <HiX /> : <HiMenu />}
           </button>
@@ -179,6 +180,7 @@ const Navbar = () => {
         <button
           className="absolute top-4 right-4 text-3xl text-black focus:outline-none"
           onClick={toggleMobileMenu}
+          aria-label="Close menu"
         >
           <HiX />
         </button>
