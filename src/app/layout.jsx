@@ -29,8 +29,6 @@ export default function RootLayout({ children }) {
         />
         <meta name="author" content="Marketiq" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        {/* Replace content with your Google Search Console verification code */}
-        <meta name="google-site-verification" content="YOUR_GOOGLE_SITE_VERIFICATION_CODE" />
 
         {/* Open Graph Metadata for Social Sharing */}
         <meta property="og:title" content="Marketiq | Revolutionizing Business Intelligence" />
