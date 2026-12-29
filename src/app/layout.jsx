@@ -11,13 +11,12 @@ export default function RootLayout({ children }) {
   return ( 
     <html lang="en" suppressHydrationWarning>
       <head>
-      <Script async src="https://www.googletagmanager.com/gtag/js?id=G-XWLB2Y5BHZ"></Script>
+      <Script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5FJZ2ZFV"></Script>
       <Script id="gtag-init" strategy="afterInteractive">
   {`
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-XWLB2Y5BHZ');
   `}
 </Script>
         {/* Basic Metadata */}
