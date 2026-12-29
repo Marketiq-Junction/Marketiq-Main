@@ -1,5 +1,5 @@
 export default function sitemap() {
-  const baseUrl = "https://marketiq.com";
+  const baseUrl = "https://marketiqjunction.in";
   const lastModified = new Date();
 
   const routes = [

@@ -35,8 +35,8 @@ export default function RootLayout({ children }) {
           property="og:description"
           content="Empowering businesses with technology-driven insights."
         />
-        <meta property="og:image" content="https://marketiq.com/lo.png" />
-        <meta property="og:url" content="https://marketiq.com/" />
+        <meta property="og:image" content="https://marketiqjunction.in/lo.png" />
+        <meta property="og:url" content="https://marketiqjunction.in/" />
         <meta property="og:type" content="website" />
 
         {/* Twitter Cards Metadata */}
@@ -46,11 +46,11 @@ export default function RootLayout({ children }) {
           name="twitter:description"
           content="Discover innovative business intelligence solutions."
         />
-        <meta name="twitter:image" content="https://marketiq.com/lo.png" />
+        <meta name="twitter:image" content="https://marketiqjunction.in/lo.png" />
 
         {/* Robots and Canonical Links */}
         <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://marketiq.com/" />
+        <link rel="canonical" href="https://marketiqjunction.in/" />
 
         {/* Structured Data (Schema Markup) */}
         <script
@@ -60,8 +60,8 @@ export default function RootLayout({ children }) {
               "@context": "https://schema.org",
               "@type": "Organization",
               name: "Marketiq",
-              url: "https://marketiq.com/",
-              logo: "https://marketiq.com/favicon/favicon-16x16.png",
+              url: "https://marketiqjunction.in/",
+              logo: "https://marketiqjunction.in/favicon/favicon-16x16.png",
               description:
                 "Revolutionizing business intelligence with data-driven insights.",
               address: {
