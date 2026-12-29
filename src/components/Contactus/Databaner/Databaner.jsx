@@ -141,7 +141,20 @@ const Databaner = () => {
         <div className="absolute bottom-0 right-0 w-96 h-96 bg-teal-400 rounded-full mix-blend-overlay filter blur-3xl opacity-30 animate-pulse" style={{ animationDelay: '1s' }}></div>
         
         {/* Floating Shapes */}
-        {[...Array(12)].map((_, i) => (
+        {[
+          { left: "12%", top: "20%", duration: "7.5s", delay: "0.4s" },
+          { left: "26%", top: "74%", duration: "9.8s", delay: "1.3s" },
+          { left: "40%", top: "14%", duration: "8.2s", delay: "2.1s" },
+          { left: "55%", top: "82%", duration: "10.5s", delay: "0.8s" },
+          { left: "69%", top: "30%", duration: "7.1s", delay: "1.9s" },
+          { left: "83%", top: "66%", duration: "11.2s", delay: "2.6s" },
+          { left: "91%", top: "24%", duration: "8.9s", delay: "0.2s" },
+          { left: "18%", top: "52%", duration: "9.4s", delay: "1.6s" },
+          { left: "34%", top: "88%", duration: "6.8s", delay: "2.4s" },
+          { left: "48%", top: "40%", duration: "10.1s", delay: "0.9s" },
+          { left: "63%", top: "58%", duration: "8.5s", delay: "1.1s" },
+          { left: "77%", top: "16%", duration: "7.9s", delay: "2.8s" },
+        ].map((shape, i) => (
           <div
             key={i}
             className={`absolute opacity-10 ${
@@ -150,10 +163,10 @@ const Databaner = () => {
                 : "w-6 h-6 border-2 border-white rounded-full"
             }`}
             style={{
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
-              animation: `floatSlow ${6 + Math.random() * 6}s ease-in-out infinite`,
-              animationDelay: `${Math.random() * 3}s`,
+              left: shape.left,
+              top: shape.top,
+              animation: `floatSlow ${shape.duration} ease-in-out infinite`,
+              animationDelay: shape.delay,
             }}
           />
         ))}

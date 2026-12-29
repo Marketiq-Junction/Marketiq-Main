@@ -41,7 +41,23 @@ function Contact1() {
         <div className="absolute bottom-0 right-0 w-96 h-96 bg-teal-400 rounded-full mix-blend-overlay filter blur-3xl opacity-20 animate-pulse" style={{ animationDelay: '1s' }}></div>
         
         {/* Floating Shapes */}
-        {[...Array(15)].map((_, i) => (
+        {[
+          { left: "10%", top: "18%", duration: "9.5s", delay: "0.5s" },
+          { left: "24%", top: "72%", duration: "12.1s", delay: "1.8s" },
+          { left: "38%", top: "12%", duration: "10.4s", delay: "3.1s" },
+          { left: "52%", top: "84%", duration: "14.2s", delay: "0.9s" },
+          { left: "66%", top: "28%", duration: "11.0s", delay: "2.4s" },
+          { left: "80%", top: "64%", duration: "13.5s", delay: "4.0s" },
+          { left: "92%", top: "22%", duration: "8.8s", delay: "1.2s" },
+          { left: "15%", top: "48%", duration: "15.1s", delay: "2.9s" },
+          { left: "31%", top: "88%", duration: "10.9s", delay: "0.3s" },
+          { left: "47%", top: "36%", duration: "12.8s", delay: "3.7s" },
+          { left: "61%", top: "58%", duration: "9.2s", delay: "1.5s" },
+          { left: "75%", top: "14%", duration: "13.0s", delay: "4.4s" },
+          { left: "86%", top: "82%", duration: "11.6s", delay: "2.1s" },
+          { left: "6%", top: "86%", duration: "14.6s", delay: "0.8s" },
+          { left: "58%", top: "92%", duration: "10.1s", delay: "3.3s" },
+        ].map((shape, i) => (
           <div
             key={i}
             className={`absolute opacity-10 ${
@@ -50,10 +66,10 @@ function Contact1() {
                 : "w-6 h-6 border-2 border-white rounded-full"
             }`}
             style={{
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
-              animation: `floatSlow ${8 + Math.random() * 8}s ease-in-out infinite`,
-              animationDelay: `${Math.random() * 5}s`,
+              left: shape.left,
+              top: shape.top,
+              animation: `floatSlow ${shape.duration} ease-in-out infinite`,
+              animationDelay: shape.delay,
             }}
           />
         ))}

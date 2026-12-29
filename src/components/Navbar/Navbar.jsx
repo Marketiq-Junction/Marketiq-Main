@@ -146,9 +146,7 @@ const Navbar = () => {
           {/* Let's Talk Button (Desktop) */}
 
           <Link
-            href="/contactus"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/Contactus"
             className="group flex items-center justify-center gap-3 cursor-pointer px-6 py-2 bg-gradient-to-r from-teal-400 to-cyan-500 text-white rounded-xl transition-all duration-300 ease-in-out hover:shadow-lg hover:scale-105"
           >
             <span className="text-base font-bold font-syne-bold">
@@ -272,7 +270,7 @@ const Navbar = () => {
 
           {/* Let's Talk Button (Mobile) */}
           <Link
-            href="/contactus"
+            href="/Contactus"
             className={`group text-xl font-semibold cursor-pointer transition-all duration-300 ${
               isActive("/aboutus") ? "text-teal-500 underline" : ""
             }`}
